@@ -155,7 +155,7 @@ def main():
     
     # Get NapCat version
     napcat_version = get_napcat_latest_version("[1/11]")
-    napcat_url = f"https://github.com/NapNeko/NapCatQQ/releases/download/{napcat_version}/NapCat.Shell.zip"
+    napcat_url = f"https://github.com/XingYunStar/NapCatQQ/releases/download/{napcat_version}/NapCat.Shell.zip"
     print()
     
     # Clean old files
@@ -1213,7 +1213,7 @@ QCE 版本: {VERSION}
 - 最简单的处理方式是重新下载官方完整包，完整解压后直接覆盖当前目录，再重新运行 `launcher-user.bat`。
 
 支持:
-- NapCat: https://github.com/NapNeko/NapCatQQ
+- NapCat: https://github.com/XingYunStar/NapCatQQ
 - QCE 插件: https://github.com/shuakami/qq-chat-exporter
 {"=" * 50}
 """

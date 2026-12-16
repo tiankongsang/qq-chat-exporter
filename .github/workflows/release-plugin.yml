@@ -34,7 +34,7 @@ jobs:
           RESPONSE=$(curl -fsSL --retry 3 --retry-delay 2 \
             -H "Accept: application/vnd.github+json" \
             -H "Authorization: Bearer ${GITHUB_TOKEN}" \
-            https://api.github.com/repos/NapNeko/NapCatQQ/releases/latest) || RESPONSE=""
+            https://api.github.com/repos/XingYunStar/NapCatQQ/releases/latest) || RESPONSE=""
           # `// empty` 已把 JSON null 归一为空串，只需判空。
           NAPCAT_VERSION=$(printf '%s' "$RESPONSE" | jq -r '.tag_name // empty') || NAPCAT_VERSION=""
           if [ -z "$NAPCAT_VERSION" ]; then
@@ -738,7 +738,7 @@ jobs:
           > [!CAUTION]
           > 本项目完全免费且开源，遵循 GPL-3.0 开源协议。如果您是通过付费渠道获取的本软件，请立即申请退款并进行举报。
 
-          [使用文档](https://shuakami.github.io/qq-chat-exporter/) | [问题反馈](https://github.com/shuakami/qq-chat-exporter/issues) | [NapCat 项目](https://github.com/NapNeko/NapCatQQ)
+          [使用文档](https://shuakami.github.io/qq-chat-exporter/) | [问题反馈](https://github.com/shuakami/qq-chat-exporter/issues) | [NapCat 项目](https://github.com/XingYunStar/NapCatQQ)
 
           ### Contributors
 
