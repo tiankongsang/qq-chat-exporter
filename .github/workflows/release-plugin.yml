@@ -91,7 +91,7 @@ jobs:
             platform: windows
             arch: x64
             binary_path: qq-chat-export-server/target/release/qce-server.exe
-          - os: macos-latest
+          - os: macos-15
             platform: macos
             arch: arm64
             binary_path: qq-chat-export-server/target/release/qce-server
@@ -175,7 +175,7 @@ jobs:
             artifact_ext: tar.gz
             server_artifact: qce-server-linux-x64
             server_binary: qce-server
-          - os: macos-latest
+          - os: macos-15
             platform: macOS
             arch: arm64
             artifact_ext: tar.gz
