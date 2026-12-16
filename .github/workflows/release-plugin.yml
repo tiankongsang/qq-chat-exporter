@@ -91,10 +91,6 @@ jobs:
             platform: windows
             arch: x64
             binary_path: qq-chat-export-server/target/release/qce-server.exe
-          - os: macos-15
-            platform: macos
-            arch: arm64
-            binary_path: qq-chat-export-server/target/release/qce-server
 
     runs-on: ${{ matrix.os }}
 
@@ -174,12 +170,6 @@ jobs:
             arch: x64
             artifact_ext: tar.gz
             server_artifact: qce-server-linux-x64
-            server_binary: qce-server
-          - os: macos-15
-            platform: macOS
-            arch: arm64
-            artifact_ext: tar.gz
-            server_artifact: qce-server-macos-arm64
             server_binary: qce-server
     
     runs-on: ${{ matrix.os }}
@@ -553,12 +543,6 @@ jobs:
           path: artifacts/NapCat-QCE-Linux-x64
           name: NapCat-QCE-Linux-x64
 
-      - name: "Download macOS Shell package artifact"
-        uses: actions/download-artifact@v4
-        with:
-          path: artifacts/NapCat-QCE-macOS-arm64
-          name: NapCat-QCE-macOS-arm64
-
       - name: "Download Framework package artifact"
         uses: actions/download-artifact@v4
         with:
@@ -807,7 +791,6 @@ jobs:
           files: |
             release-files/NapCat-QCE-Windows-x64-${{ github.ref_name }}.zip
             release-files/NapCat-QCE-Linux-x64-${{ github.ref_name }}.tar.gz
-            release-files/NapCat-QCE-macOS-arm64-${{ github.ref_name }}.tar.gz
             release-files/NapCat-Framework-QCE-${{ github.ref_name }}.zip
             release-files/napcat-plugin-qce.zip
             release-files/QQChatExporter-Installer-${{ github.ref_name }}.exe
